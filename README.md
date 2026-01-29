@@ -1,11 +1,34 @@
-<div align="center">
+# QuestAI - Raspberry Pi Deployment Protocol
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+QuestAI is a local-first, AI-enhanced learning platform designed for edge devices.
 
-  <h1>Built with AI Studio</h2>
+## 1. Prerequisites (Raspberry Pi)
+Ensure you have Python 3 and Node.js installed on your Raspberry Pi.
+```bash
+sudo apt update
+sudo apt install python3-pip nodejs npm
+```
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 2. Install Dependencies
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+**Backend (Python):**
+```bash
+pip3 install -r requirements.txt
+```
 
-</div>
+**Frontend (Node.js):**
+```bash
+npm install
+```
+
+## 3. Setup Local AI (Ollama)
+You must have Ollama installed on the device accessing the website (the Client), OR if accessing from the Pi itself, install on the Pi.
+
+1.  **Install Ollama:** [https://ollama.com](https://ollama.com)
+2.  **Pull the Model:**
+    ```bash
+    ollama pull llama3
+    ```
+3.  **Configure CORS:**
+    To allow the web app to talk to Ollama, you must set the `OLLAMA_ORIGINS` environment variable.
+    

@@ -1,0 +1,8 @@
+{
+  "name": "Copy of QuestAI",
+  "description": "A gamified AI learning platform that transforms study sessions into epic quests with real-time AI guidance and progression systems.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
